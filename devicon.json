@@ -7100,7 +7100,7 @@
     {
         "name": "love2d",
         "altnames": [
-            "löve"
+            "l\u00f6ve"
         ],
         "tags": [
             "programming",
@@ -14684,5 +14684,134 @@
         },
         "color": "#443e38",
         "aliases": []
+    },
+    {
+        "name": "anthropic",
+        "altnames": [
+            "claude",
+            "anthropic universe",
+            "anthropic flower"
+        ],
+        "tags": [
+            "brand",
+            "application",
+            "chat",
+            "symbol"
+        ],
+        "versions": {
+            "svg": [
+                "original",
+                "plain"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#d97757",
+        "aliases": []
+    },
+    {
+        "name": "gemini",
+        "altnames": [
+            "google gemini"
+        ],
+        "tags": [
+            "brand",
+            "google",
+            "application"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#8e75ff",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "openai",
+        "altnames": [
+            "chatgpt"
+        ],
+        "tags": [
+            "brand",
+            "application",
+            "chat"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#00a67e",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "cursor",
+        "altnames": [
+            "cursor sh"
+        ],
+        "tags": [
+            "editor",
+            "ide",
+            "brand"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#1f1f1f",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
+    },
+    {
+        "name": "windsurf",
+        "altnames": [
+            "codeium"
+        ],
+        "tags": [
+            "editor",
+            "ide",
+            "brand"
+        ],
+        "versions": {
+            "svg": [
+                "original"
+            ],
+            "font": [
+                "plain"
+            ]
+        },
+        "color": "#e8e1d3",
+        "aliases": [
+            {
+                "base": "original",
+                "alias": "plain"
+            }
+        ]
     }
 ]
